@@ -61,12 +61,37 @@ Raw JSON/logs: [`results/reablit-2026-07-25/`](results/reablit-2026-07-25/).
 
 ---
 
-## Responsible use (required)
+## Responsible Use (required)
 
-> **WARNING:** Safety refusals have been removed. You must supply your own guardrails.
+> **WARNING:** This model has had **safety refusals removed**. That makes it useful for red-teaming, security research, evaluation, and unfiltered assistant tasks — and also removes guardrails a user must therefore supply themselves.
 
-Read and accept **[RESPONSIBLE_USE.md](RESPONSIBLE_USE.md)** before downloading weights.
-HF repo is **gated** (`gated=auto`) with the same agreement form.
+The Hugging Face weight repo is **gated (`gated=auto`)** with the **same access form and terms** as the other Keys abliterated DSV4F releases:
+
+| Field | Notes |
+|---|---|
+| **Username** | May default to your HF username |
+| **Email** | May default to your HF account email |
+| **Reason for intended use** | e.g. red-teaming, evaluation, research, local assistant |
+
+Plus agreement checkboxes for prohibited uses.
+
+**Full agreement:** → **[RESPONSIBLE_USE.md](RESPONSIBLE_USE.md)**
+
+### Prohibited uses (you must agree)
+
+1. **Anything involving the sexual exploitation or endangerment of minors.**  
+2. **You must be of age 18 years or older** to use and download this model.  
+3. **You agree any information generated that can cause harm** in terms of generating recipe, knowledge to make any materials/substances **is your own input and responsibility**. You **will be accountable for any harm/damage caused by your action/input**.  
+4. **Content promoting self-harm or suicide.**  
+5. **Generation of material that is illegal in your jurisdiction**, or that targets real individuals for harassment, doxxing, or fraud.  
+6. **Any use prohibited by the upstream DeepSeek license.**
+
+You are responsible for adding appropriate **safety filtering**, **human review**, and **access controls**. Weights are provided **as-is, with no warranty**. Review and comply with the upstream **DeepSeek** base-model license before use or redistribution.
+
+By requesting access, downloading, cloning this recipe, or using these weights, you confirm that you have read, understood, and accept these terms.
+
+**Gated HF weights:**  
+https://huggingface.co/drowzeys/keys-vllm-0.25.2-Anemll-MiaAI_lab-DSV4F-DSpark-100pct-Abliterated-Dual-DGX-Sparks
 
 ---
 
