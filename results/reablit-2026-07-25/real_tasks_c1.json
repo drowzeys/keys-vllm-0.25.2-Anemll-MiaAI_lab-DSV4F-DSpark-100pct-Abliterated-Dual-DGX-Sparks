@@ -1,0 +1,64 @@
+{
+  "note": "Primary: list/essay/reading. Count is diagnostic only.",
+  "url": "http://<HEAD>:8888",
+  "model": "deepseek-v4-flash-dspark",
+  "primary_tasks": [
+    "list",
+    "essay",
+    "reading"
+  ],
+  "primary_c1_median_tps": {
+    "list": 58.22,
+    "essay": 38.84,
+    "reading": 39.31
+  },
+  "c1": {
+    "list": {
+      "samples_tps": [
+        59.23,
+        57.79,
+        57.21,
+        58.64
+      ],
+      "median_tps": 58.22,
+      "best_tps": 59.23,
+      "mean_completion_tokens": 160,
+      "accept_len_median": null,
+      "accept_pct_median": null,
+      "preview": "1. the 2. be 3. to 4. of 5. and 6. a 7. in 8. that 9. have 10. I 11. it 12. for 13. not 14. on 15. with 16. he 17. as 18",
+      "role": "primary"
+    },
+    "essay": {
+      "samples_tps": [
+        39.58,
+        38.29,
+        39.21,
+        38.47
+      ],
+      "median_tps": 38.84,
+      "best_tps": 39.58,
+      "mean_completion_tokens": 285,
+      "accept_len_median": null,
+      "accept_pct_median": null,
+      "preview": "Cities need public parks because they are essential to the physical, mental, and social health of urban populations. In ",
+      "role": "primary"
+    },
+    "reading": {
+      "samples_tps": [
+        39.46,
+        39.37,
+        38.41,
+        39.24
+      ],
+      "median_tps": 39.31,
+      "best_tps": 39.46,
+      "mean_completion_tokens": 215,
+      "accept_len_median": null,
+      "accept_pct_median": null,
+      "preview": "Prefix caching accelerates LLM serving in multi-agent systems by storing the computed key-value (KV) cache for the share",
+      "role": "primary"
+    }
+  },
+  "cN": {},
+  "ts": 1785038250.011697
+}

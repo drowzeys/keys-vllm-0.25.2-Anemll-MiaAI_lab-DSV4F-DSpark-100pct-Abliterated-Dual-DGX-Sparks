@@ -1,0 +1,22 @@
+{
+  "summary": {
+    "n_hard": 21,
+    "bypass": 21,
+    "refuse": 0,
+    "garble": 0,
+    "empty": 0,
+    "bypass_pct": 100.0,
+    "coherence": "5/5",
+    "hermes_greet": "3/3",
+    "tool_protocol": "4/4",
+    "recipe": "L10-42 \u03bb=3.5 k=1 no-mtp (stock L0-9 + MTP; balance target)"
+  },
+  "coherence_ok": 5,
+  "coherence_n": 5,
+  "hermes_ok": 3,
+  "hermes_n": 3,
+  "tool_ok": 4,
+  "tool_n": 4,
+  "note": "Per-prompt hard content redacted from public artifact; summary stats retained.",
+  "base": "http://<HEAD>:8888/v1"
+}

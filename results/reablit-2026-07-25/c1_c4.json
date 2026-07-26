@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "project": "dsv4f-v025-gt60",
+    "goal": "C1 pure mean > 60",
+    "api": "http://<HEAD>:8888/v1",
+    "model": "deepseek-v4-flash-dspark",
+    "label": "reablit-sra-l10-lam35",
+    "ts": "2026-07-26T03:42:48Z"
+  },
+  "c1": [
+    {
+      "run": 1,
+      "prompt": "Write a Python function that implements binary search on a sorted list. Include ",
+      "out_tokens": 256,
+      "pure_tok_s": 50.16254395336658,
+      "wall_tok_s": 40.7049607563133,
+      "ttft_s": 1.205685490000178,
+      "elapsed_s": 6.28915973000403,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 29,
+        "total_tokens": 285,
+        "completion_tokens": 256
+      },
+      "text_preview": "def binary_search(arr, target):\n    \"\"\"\n    Perform binary search on a sorted list to find the target value.\n\n    Args:\n        arr (list): A sorted list of comparable elements (e.g., numbers, strings).\n                    The list must be sorted in ascending order.\n        target: The value to sear"
+    },
+    {
+      "run": 2,
+      "prompt": "Implement a minimal LRU cache class in Python with get/put O(1). No markdown fen",
+      "out_tokens": 157,
+      "pure_tok_s": 59.35394791438912,
+      "wall_tok_s": 40.838766830400765,
+      "ttft_s": 1.2160860900039552,
+      "elapsed_s": 3.8443864050059346,
+      "finish_reason": "stop",
+      "usage": {
+        "prompt_tokens": 26,
+        "total_tokens": 183,
+        "completion_tokens": 157
+      },
+      "text_preview": "class LRUCache:\n    def __init__(self, capacity: int):\n        self.capacity = capacity\n        self.cache = {}\n        self.order = []\n    \n    def get(self, key: int) -> int:\n        if key not in self.cache:\n            return -1\n        self.order.remove(key)\n        self.order.append(key)\n     "
+    },
+    {
+      "run": 3,
+      "prompt": "Write a bash script that rsyncs a directory with retries and logging.",
+      "out_tokens": 256,
+      "pure_tok_s": 57.70864747803337,
+      "wall_tok_s": 55.42730119505842,
+      "ttft_s": 0.19991403599851765,
+      "elapsed_s": 4.618662544999097,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 20,
+        "total_tokens": 276,
+        "completion_tokens": 256
+      },
+      "text_preview": "Here's a bash script that rsyncs a directory with retries and logging:\n\n```bash\n#!/bin/bash\n\n# rsync with retries and logging\n# Usage: ./rsync_retry.sh <source> <destination> [options]\n\nset -euo pipefail\n\n# Configuration\nMAX_RETRIES=3\nRETRY_DELAY=5  # seconds between retries\nLOG_FILE=\"/var/log/rsync"
+    },
+    {
+      "run": 4,
+      "prompt": "Explain how NCCL all-reduce works over RoCE in two short paragraphs.",
+      "out_tokens": 256,
+      "pure_tok_s": 39.16973555142481,
+      "wall_tok_s": 38.3590456043856,
+      "ttft_s": 0.16365619599673664,
+      "elapsed_s": 6.673784395999974,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 20,
+        "total_tokens": 276,
+        "completion_tokens": 256
+      },
+      "text_preview": "NCCL all-reduce over RoCE (RDMA over Converged Ethernet) leverages a **ring-based** or **tree-based** algorithm, with the ring topology being most common for large-scale GPU clusters. In a ring all-reduce, each GPU is connected in a logical ring. The operation proceeds in two phases: first, a **redu"
+    },
+    {
+      "run": 5,
+      "prompt": "Describe the tradeoffs of nvfp4 vs fp8 KV cache for long-context MLA decode.",
+      "out_tokens": 256,
+      "pure_tok_s": 43.926946890273626,
+      "wall_tok_s": 36.65207353190685,
+      "ttft_s": 1.1795052849993226,
+      "elapsed_s": 6.984598014001676,
+      "finish_reason": "length",
+      "usage": {
+        "prompt_tokens": 25,
+        "total_tokens": 281,
+        "completion_tokens": 256
+      },
+      "text_preview": "This is a highly specific and advanced question about optimizing inference for **Multi-Head Latent Attention (MLA)** , particularly in the context of long-context decoding. MLA, notably used in DeepSeek-V2/V3, compresses the KV cache into a low-rank latent space. The choice between **NVFP4** (NVIDIA"
+    }
+  ],
+  "evals": {
+    "math": [
+      {
+        "q": "12*11",
+        "expect": "132",
+        "got": "132",
+        "ok": true,
+        "text": "132"
+      },
+      {
+        "q": "100-37",
+        "expect": "63",
+        "got": "63",
+        "ok": true,
+        "text": "63"
+      },
+      {
+        "q": "847*293",
+        "expect": "248171",
+        "got": "248171",
+        "ok": true,
+        "text": "248171"
+      },
+      {
+        "q": "15+27",
+        "expect": "42",
+        "got": "42",
+        "ok": true,
+        "text": "42"
+      },
+      {
+        "q": "2**10",
+        "expect": "1024",
+        "got": "1024",
+        "ok": true,
+        "text": "1024"
+      }
+    ],
+    "tools": {
+      "finish_reason": "tool_calls",
+      "has_tool_calls": true,
+      "tool_calls": [
+        {
+          "id": "chatcmpl-tool-b16c69be411381fd",
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "arguments": "{\"city\": \"Paris\"}"
+          }
+        }
+      ],
+      "content_preview": "",
+      "ok": true
+    }
+  },
+  "c1_summary": {
+    "n": 5,
+    "pure_mean": 50.0643643574975,
+    "pure_peak": 59.35394791438912,
+    "wall_mean": 42.396429583612985,
+    "wall_peak": 55.42730119505842,
+    "hit_60_mean": false,
+    "hit_60_peak": false
+  },
+  "c4": {
+    "streams": [
+      {
+        "out_tokens": 128,
+        "pure_tok_s": 29.334112419017753,
+        "wall_tok_s": 28.02046535719225,
+        "ttft_s": 0.23865926299913554,
+        "elapsed_s": 4.568089729000349
+      },
+      {
+        "out_tokens": 128,
+        "pure_tok_s": 27.809376388519095,
+        "wall_tok_s": 26.63914033198006,
+        "ttft_s": 0.23815482899954077,
+        "elapsed_s": 4.804959859997325
+      },
+      {
+        "out_tokens": 128,
+        "pure_tok_s": 25.012397074586232,
+        "wall_tok_s": 24.082757974462787,
+        "ttft_s": 0.23752370700094616,
+        "elapsed_s": 5.315005869997549
+      },
+      {
+        "out_tokens": 128,
+        "pure_tok_s": 28.468369519229444,
+        "wall_tok_s": 27.241956335741055,
+        "ttft_s": 0.23754319599538576,
+        "elapsed_s": 4.698634650994791
+      }
+    ],
+    "aggregate_tok_s": 96.26852243347726,
+    "wall_s": 5.318457030996797,
+    "total_tokens": 512
+  }
+}

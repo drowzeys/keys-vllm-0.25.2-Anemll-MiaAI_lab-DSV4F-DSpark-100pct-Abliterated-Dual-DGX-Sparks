@@ -1,0 +1,31 @@
+# Local secrets / fabric
+recipe-2x/.env.dspark
+.env
+.env.*
+!.env*.example
+**/.env.dspark
+
+# Caches / weights (never commit)
+models/
+*.safetensors
+*.pt
+*.bin
+*.gguf
+.cache/
+__pycache__/
+*.pyc
+
+# Runtime
+logs/
+*.log
+/tmp/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/*
+!.vscode/settings.json
+
+# Agent local
+.claude/
+.codex/
