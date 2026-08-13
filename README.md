@@ -95,6 +95,11 @@ https://huggingface.co/drowzeys/keys-vllm-0.25.2-Anemll-MiaAI_lab-DSV4F-DSpark-1
 
 ---
 
+
+## Co-tenant MiniMax-H3 rendering
+
+This serve shares its pair with MiniMax-H3 video rendering — co-tenancy budget, OOM victim ordering, render-farm mode, and the DS4 restore pitfall are documented in [docs/H3_COTENANCY_AND_FARM_MODE.md](docs/H3_COTENANCY_AND_FARM_MODE.md).
+
 ## Credits (please read)
 
 **Primary upstream (star these):**
