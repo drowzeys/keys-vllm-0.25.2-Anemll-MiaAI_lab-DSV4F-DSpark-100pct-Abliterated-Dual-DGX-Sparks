@@ -34,3 +34,12 @@ CRASH at init (WorkerProc initialization failure during the startup memory profi
 a ComfyUI `/free` is NOT sufficient. The only reliable restore is fully ordered:
 **teardown everything → DS4 first → wait for `/v1/models` healthy → H3 last.**
 `farm-mode.sh exit` encodes exactly this.
+
+
+## Continuation-chain rendering (v6 pipeline)
+
+For continuous-take productions (latent-carried clip chains, world-morph shots), the
+full sealed stack, driver, and five field findings live in the Power Pack repo:
+[`docs/H3_INFINITE_CONTINUATION_V6.md`](https://github.com/drowzeys/keys-DGX-Sparkticus-Ultimate-Power-Pack-Unleashed-Dual-DGX-Sparks-Needed/blob/main/docs/H3_INFINITE_CONTINUATION_V6.md).
+Co-tenancy note: chains need bf16-resident nodes (farm mode on the DS4 pair, or any
+co-tenant-free GB10); ESRGAN upscale passes are light and can run co-tenant.
