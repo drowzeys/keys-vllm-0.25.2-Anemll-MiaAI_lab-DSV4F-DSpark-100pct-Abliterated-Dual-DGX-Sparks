@@ -64,3 +64,11 @@ replace(
 
 print("Stage C DeepSeek V4 nvfp4_ds_mla padded page probe applied")
 PY
+# --- GB10 vLLM spin-wait fix -------------------------------------------------
+# https://nacyot.github.io/artifacts/vllm-spin-wait-gb10/  (see GB10_SPIN_WAIT_PATCH.md)
+# SpinCondition.wait() busy-loops 1s before sleeping; decode messages arrive every
+# few ms, so CPU cores spin at max clock burning 10-20W. On GB10 the CPU and GPU
+# share one SoC thermal budget, so that heat throttles the GPU. 1s -> 2ms.
+# Guarded: never fails the build if this image has no vLLM at that path.
+RUN f=$(find /usr/local/lib -name shm_broadcast.py -path "*device_communicators*" 2>/dev/null | head -1); \
+    if [ -n "$f" ]; then sed -i 's/busy_loop_s: float = 1,/busy_loop_s: float = 0.002,/' "$f"; fi
